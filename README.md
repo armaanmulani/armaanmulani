@@ -15,7 +15,7 @@ Computer Science undergraduate at VIT Bhopal (B.Tech CSE, 2024–2028, CGPA 8.3/
  
 ## 🚀 About Me
  
-- 🔭 **Building:** NettyGate, a Layer-7 API gateway on Netty
+- 🔭 **Building:** Real-Time Messaging Platform
 - 🌱 **Learning:** System design, cloud architecture and GATE CS
 - 🤝 **Open to:** Backend SDE internships, distributed systems collaborations and hackathons
 - ⚽ **Off the keyboard:** Football and watching *Become an Officer*
